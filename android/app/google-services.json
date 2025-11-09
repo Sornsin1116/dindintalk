@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "286377008769",
+    "firebase_url": "https://dindintalk-5717a-default-rtdb.firebaseio.com",
+    "project_id": "dindintalk-5717a",
+    "storage_bucket": "dindintalk-5717a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286377008769:android:6361ab8ee70e3cc3717780",
+        "android_client_info": {
+          "package_name": "com.example.dindintalk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh68fSvNNeCcpflMfRuVhuZLgYv6Dusns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
